@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نوافذ 11</string>
+    <string name="os_version">نوافذ 11 برو — الإصدار 24H2</string>
+    <string name="lock_screen_hint">اسحب للأعلى أو انقر لفتح سطح المكتب</string>
+    <string name="start_button">ابدأ</string>
+    <string name="search_placeholder">ابحث عن تطبيق أو ملف أو موقع...</string>
+    <string name="widgets_button">الويدجت</string>
+    <string name="task_view_button">عرض المهام</string>
+    <string name="quick_settings">الإعدادات السريعة</string>
+    <string name="notifications_center">الإشعارات</string>
+    <string name="no_notifications">لا توجد إشعارات جديدة</string>
+    <string name="pinned_apps">المثبتة</string>
+    <string name="all_apps">كافة التطبيقات</string>
+    <string name="recommended">مقترح</string>
+    <string name="android_apps">تطبيقات الهاتف</string>
+    <string name="back">رجوع</string>
+    <string name="close">إغلاق</string>
+    <string name="minimize">تصغير</string>
+    <string name="maximize">تكبير</string>
+    <string name="restore">استعادة</string>
+    <string name="snap_layouts">تخطيطات المحاذاة</string>
+    <string name="recycle_bin_empty">سلة المحذوفات فارغة</string>
+    <string name="folder_empty">هذا المجلد فارغ</string>
+</resources>

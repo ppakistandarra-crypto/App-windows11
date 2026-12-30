@@ -1,0 +1,6 @@
+{
+  "name": "نوافذ 11",
+  "description": "محاكي ويندوز 11 عربي متكامل وسريع بنظام النوافذ المتعددة والتكامل مع تطبيقات وملفات الهاتف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
